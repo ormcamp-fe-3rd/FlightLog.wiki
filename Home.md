@@ -4,7 +4,7 @@
 - 작업 기간: 25. 01. 06. ~ 25. 02. 06. (기획 및 발표 포함)
 - *본 프로젝트는 모빌리티원(MobilityOne)의 일부 데이터를 제공받아 제작된 기업 프로젝트입니다.
 
-
+<br>
 
 
 
@@ -15,6 +15,10 @@
 - tailwind 및 daisy ui의 활용
 - 세션을 통한 회원 전용 기능 구현
 - three.js를 활용한 드론의 움직임 구현
+
+<br>
+
+
 
 ## 기술 스택
 
@@ -27,6 +31,8 @@
 | Development Tools  | ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)                                                                                                                                                                                                                                                            |
 
 <br>
+
+
 
 ## 팀 소개
 
